@@ -1,0 +1,7 @@
+# Never serve the secrets file directly (Apache / cPanel hosting)
+<Files "config.php">
+  Require all denied
+</Files>
+<Files "config.example.php">
+  Require all denied
+</Files>
