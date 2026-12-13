@@ -218,9 +218,9 @@ lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
 
 // contact form -> Telegram (via /api/send serverless function)
 const MSG = {
-  uz: {sending: 'Yuborilmoqda…', ok: "Rahmat! Xabaringiz qabul qilindi. Menejerimiz tez orada siz bilan bog'lanadi.", fail: "Xabar yuborilmadi. Iltimos, qayta urinib ko'ring yoki +998 94 158-20-00 raqamiga qo'ng'iroq qiling."},
-  ru: {sending: 'Отправка…', ok: 'Спасибо! Ваше сообщение получено. Наш менеджер скоро свяжется с вами.', fail: 'Не удалось отправить. Попробуйте ещё раз или позвоните: +998 94 158-20-00.'},
-  en: {sending: 'Sending…', ok: 'Thank you! Your message has been received. Our manager will contact you shortly.', fail: 'Could not send. Please try again or call +998 94 158-20-00.'}
+  uz: {sending: 'Yuborilmoqda…', ok: "Rahmat! Xabaringiz qabul qilindi. Menejerimiz tez orada siz bilan bog'lanadi.", fail: "Xabar yuborilmadi. Iltimos, qayta urinib ko'ring yoki +998 94 158-52-00 raqamiga qo'ng'iroq qiling."},
+  ru: {sending: 'Отправка…', ok: 'Спасибо! Ваше сообщение получено. Наш менеджер скоро свяжется с вами.', fail: 'Не удалось отправить. Попробуйте ещё раз или позвоните: +998 94 158-52-00.'},
+  en: {sending: 'Sending…', ok: 'Thank you! Your message has been received. Our manager will contact you shortly.', fail: 'Could not send. Please try again or call +998 94 158-52-00.'}
 };
 const form = $('#form');
 form.addEventListener('submit', async e => {
@@ -474,8 +474,8 @@ if (!calm && 'IntersectionObserver' in window) {
 /* ============ FAQ chat (no AI, answers from the list below) ============ */
 const ACT = {
   tg1:  {href: 'https://t.me/+998995355060', uz: 'Telegram: +998 99 535-50-60', ru: 'Telegram: +998 99 535-50-60', en: 'Telegram: +998 99 535-50-60', ext: true},
-  tg2:  {href: 'https://t.me/+998941582000', uz: 'Telegram: +998 94 158-20-00', ru: 'Telegram: +998 94 158-20-00', en: 'Telegram: +998 94 158-20-00', ext: true},
-  call: {href: 'tel:+998941582000', uz: "Qo'ng'iroq qilish", ru: 'Позвонить', en: 'Call us'},
+  tg2:  {href: 'https://t.me/+998941585200', uz: 'Telegram: +998 94 158-52-00', ru: 'Telegram: +998 94 158-52-00', en: 'Telegram: +998 94 158-52-00', ext: true},
+  call: {href: 'tel:+998941585200', uz: "Qo'ng'iroq qilish", ru: 'Позвонить', en: 'Call us'},
   form: {href: '#contact', uz: 'Ariza qoldirish', ru: 'Оставить заявку', en: 'Send a request'},
   mail: {href: 'mailto:atlestextile@gmail.com', uz: 'Email yozish', ru: 'Написать на email', en: 'Email us'},
   map:  {href: 'https://maps.app.goo.gl/jEzYGgGzeByror7A8', uz: 'Xaritada ochish', ru: 'Открыть на карте', en: 'Open map', ext: true},
@@ -547,9 +547,9 @@ const FAQ = [
      en:'113 Chinor St., Pop district, Namangan region, Uzbekistan. Please call before visiting.'}, act:['map','call']},
  {k:['aloqa','telefon','raqam','bog\'lan','qo\'ng\'iroq','pochta','email','telegram','contact','phone','call','number','reach','связ','телефон','номер','позвон','почт','контакт'],
   q:{uz:"Siz bilan qanday bog'lanaman?",ru:'Как с вами связаться?',en:'How can I contact you?'},
-  a:{uz:"Telefon va Telegram: +998 99 535-50-60, +998 94 158-20-00 (@AtlesTextile)\nEmail: atlestextile@gmail.com\nYoki ariza qoldiring — menejer o'zi qo'ng'iroq qiladi.",
-     ru:'Телефон и Telegram: +998 99 535-50-60, +998 94 158-20-00 (@AtlesTextile)\nEmail: atlestextile@gmail.com\nИли оставьте заявку — менеджер перезвонит.',
-     en:'Phone and Telegram: +998 99 535-50-60, +998 94 158-20-00 (@AtlesTextile)\nEmail: atlestextile@gmail.com\nOr send a request and our manager will call you back.'}, act:['tg1','tg2','call','form','mail','map']},
+  a:{uz:"Telefon va Telegram: +998 99 535-50-60, +998 94 158-52-00 (@AtlesTextile)\nEmail: atlestextile@gmail.com\nYoki ariza qoldiring — menejer o'zi qo'ng'iroq qiladi.",
+     ru:'Телефон и Telegram: +998 99 535-50-60, +998 94 158-52-00 (@AtlesTextile)\nEmail: atlestextile@gmail.com\nИли оставьте заявку — менеджер перезвонит.',
+     en:'Phone and Telegram: +998 99 535-50-60, +998 94 158-52-00 (@AtlesTextile)\nEmail: atlestextile@gmail.com\nOr send a request and our manager will call you back.'}, act:['tg1','tg2','call','form','mail','map']},
  {k:['muddat','qancha vaqt','qachon tayyor','necha kun','tez','srok','lead time','how long','deadline','turnaround','delivery time','срок','сколько времени','когда будет','как быстро'],
   q:{uz:'Buyurtma qancha muddatda tayyor bo\'ladi?',ru:'Какие сроки изготовления?',en:'What is the lead time?'},
   a:{uz:"Muddat model, mato va partiya hajmiga bog'liq. Kunlik quvvatimiz 2500–8000 dona, shuning uchun katta partiyalarni ham bajara olamiz. Aniq muddatni menejer buyurtmangizni ko'rib aytadi.",
