@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://atles-textile.uz/sitemap.xml

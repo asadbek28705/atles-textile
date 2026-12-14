@@ -22,7 +22,7 @@ const CHATS = (process.env.TELEGRAM_CHAT_ID || '').split(',').map(s => s.trim())
 const API = process.env.TELEGRAM_API || 'https://api.telegram.org';
 
 const TYPES = {'.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
-  '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.ico': 'image/x-icon'};
+  '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.ico': 'image/x-icon', '.xml': 'application/xml; charset=utf-8', '.txt': 'text/plain; charset=utf-8'};
 const BLOCKED = /^\/(server\.js|api\/|\.)|\/\./; // never serve code, api sources or dotfiles
 const LANGS = {uz: "O'zbekcha", ru: 'Русский', en: 'English'};
 const hits = new Map(); // ip -> last send time
