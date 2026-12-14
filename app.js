@@ -132,7 +132,7 @@ const PRODUCTS = [
   {img:'p8', n:10, fab:[['Karde supreme',[[100,'cotton']]]]}
 ];
 const SWATCH = ['#17120e','#ffffff','#0f4c83','#7a1e2c','#bc2749','#2f6b4f','#c9b79c','#7d8590','#e7b9c6','#3d2b6b'];
-const SHOP_IMG = ['cutting','foto1','quality','glad_1'];
+const SHOP_IMG = ['cutting','foto1','quality','ironing'];
 const EQUIP = [['JUKI','Yaponiya / Япония / Japan'],['JACK',''],['Overlock JACK',''],['DOSO Richman',''],['Zinger',''],['MALRAM + MEK-80','']];
 const VIDEOS = [
   ['nCRV670PJYc','https://img.youtube.com/vi/nCRV670PJYc/maxresdefault.jpg'],
